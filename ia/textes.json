@@ -1,0 +1,246 @@
+{
+  "notions": {
+    "Multiplication Whole Numbers": {
+      "chapitre": "nombres",
+      "texte": "Multiply whole numbers using repeated addition, groups, and multiplication tables."
+    },
+    "Equivalent Fractions": {
+      "chapitre": "nombres",
+      "texte": "Identify and practice equivalent fractions. Scale the numerator and denominator by the same factor."
+    },
+    "Percent Of": {
+      "chapitre": "nombres",
+      "texte": "Find a percentage of a number. Multiply a quantity by the percent expressed as a fraction or a decimal."
+    },
+    "Order of Operations All": {
+      "chapitre": "aires",
+      "texte": "Use the order of operations in arithmetic expressions. Evaluate parentheses before multiplication and division."
+    },
+    "Area Triangle": {
+      "chapitre": "aires",
+      "texte": "Find the area of a triangle: multiply the base by the perpendicular height and divide by two."
+    },
+    "Area Trapezoid": {
+      "chapitre": "aires",
+      "texte": "Find the area of a trapezoid from its two parallel bases and the perpendicular height."
+    },
+    "egalite": {
+      "chapitre": "equations",
+      "texte": "Keep an equation balanced by performing the same addition or subtraction on both sides."
+    },
+    "isoler": {
+      "chapitre": "equations",
+      "texte": "Solve a two-step linear equation by isolating the unknown with inverse operations."
+    },
+    "modeliser": {
+      "chapitre": "equations",
+      "texte": "Model a word problem by translating it into a linear equation and checking the solution."
+    },
+    "serie": {
+      "chapitre": "statistiques",
+      "texte": "Sort a list of data values in ascending order and keep all repeated values."
+    },
+    "moyenne": {
+      "chapitre": "statistiques",
+      "texte": "Calculate the arithmetic mean by dividing the sum of the data values by the count."
+    },
+    "mediane": {
+      "chapitre": "statistiques",
+      "texte": "Order the data and find the middle value or the average of the middle two values."
+    },
+    "hypotenuse": {
+      "chapitre": "pythagore",
+      "texte": "Identify the hypotenuse opposite the right angle in a right triangle."
+    },
+    "carres": {
+      "chapitre": "pythagore",
+      "texte": "Practice perfect squares and use square roots to find the original positive number."
+    },
+    "pythagore": {
+      "chapitre": "pythagore",
+      "texte": "Use the Pythagorean theorem to find a missing side length in a right triangle."
+    },
+    "variable-python": {
+      "chapitre": "python",
+      "texte": "Create and update Python variables with assignments to store values."
+    },
+    "condition-python": {
+      "chapitre": "python",
+      "texte": "Write if and else statements in Python to branch on comparisons."
+    },
+    "positions-binaires": {
+      "chapitre": "binaire",
+      "texte": "Understand the binary number system. Read the place value of each bit as a power of two."
+    },
+    "conversion-binaire": {
+      "chapitre": "binaire",
+      "texte": "Convert binary numbers to decimal by adding the place values of the bits set to one."
+    },
+    "unites-vitesse": {
+      "chapitre": "vitesse",
+      "texte": "Convert between hours, minutes, and seconds. Express distance and time with compatible units."
+    },
+    "vitesse-moyenne": {
+      "chapitre": "vitesse",
+      "texte": "Calculate average speed by dividing the total distance by the total travel time."
+    },
+    "boucle-circuit": {
+      "chapitre": "electricite",
+      "texte": "Distinguish open and closed electrical circuits and explain how a switch breaks the loop."
+    },
+    "branches-circuit": {
+      "chapitre": "electricite",
+      "texte": "Identify series and parallel connections by looking at the number of current paths."
+    },
+    "english-be": {
+      "chapitre": "presentation",
+      "texte": "Choose am, is, or are to agree with the subject of the English verb to be."
+    },
+    "english-intro": {
+      "chapitre": "presentation",
+      "texte": "Introduce yourself in English. Ask and answer questions about names, ages, and origins with to be."
+    },
+    "english-present-agreement": {
+      "chapitre": "present",
+      "texte": "Choose the correct present simple verb forms for different subjects. Use third person singular s after he, she or it."
+    },
+    "english-present-negative": {
+      "chapitre": "present",
+      "texte": "Use do not or does not and the base verb to form negative sentences in the simple present."
+    },
+    "genre-nombre": {
+      "chapitre": "groupe-nominal",
+      "texte": "Identify the gender and number of nouns in French and select matching determiners."
+    },
+    "accord-adjectif": {
+      "chapitre": "groupe-nominal",
+      "texte": "Make French adjectives agree with nouns in masculine, feminine, singular, and plural forms."
+    },
+    "reperer-sujet": {
+      "chapitre": "sujet-verbe",
+      "texte": "Identify the noun phrase that is the subject of the verb in a French sentence."
+    },
+    "accord-verbe": {
+      "chapitre": "sujet-verbe",
+      "texte": "Apply subject and verb agreement in French. Choose the correct verb ending for a singular or plural subject."
+    }
+  },
+  "ressources": {
+    "Multiplier des nombres entiers": {
+      "chapitre": "nombres",
+      "texte": "Whole number multiplication with repeated addition and groups. Learn how to multiply whole numbers."
+    },
+    "S’exercer sur les fractions équivalentes": {
+      "chapitre": "nombres",
+      "texte": "Practice identifying equivalent fractions by scaling the numerator and denominator by the same number."
+    },
+    "Calculer le pourcentage d’un nombre": {
+      "chapitre": "nombres",
+      "texte": "Work through an example of taking a percentage of a number using fractions and decimals."
+    },
+    "Les priorités opératoires": {
+      "chapitre": "aires",
+      "texte": "Order of operations with parentheses, multiplication, division, addition, and subtraction."
+    },
+    "Calculer l’aire d’un triangle": {
+      "chapitre": "aires",
+      "texte": "Calculate triangle area from its base and perpendicular height, with worked examples."
+    },
+    "Calculer l’aire d’un trapèze": {
+      "chapitre": "aires",
+      "texte": "Calculate trapezoid area using the parallel bases and height, with worked examples."
+    },
+    "Moyenne et médiane": {
+      "chapitre": "statistiques",
+      "texte": "Find the mean and median of a data set. Compute the average and the middle ordered value."
+    },
+    "Repérer l’hypoténuse": {
+      "chapitre": "pythagore",
+      "texte": "Identify the hypotenuse, the side opposite the right angle in a right triangle."
+    },
+    "Exercices guidés sur Pythagore": {
+      "chapitre": "pythagore",
+      "texte": "Practice using the Pythagorean theorem to find a missing side length in a right triangle."
+    },
+    "Réviser les carrés et les racines carrées": {
+      "chapitre": "pythagore",
+      "texte": "Learn perfect squares and square roots. Find the positive number that was squared."
+    },
+    "Premiers pas en Python": {
+      "chapitre": "python",
+      "texte": "Get started with Python variables and assignments to store values and evaluate expressions."
+    },
+    "Conditions et algorithmes en Python": {
+      "chapitre": "python",
+      "texte": "Write Python conditions with comparisons and if or else statements to make decisions in an algorithm."
+    },
+    "Comprendre les bits et le système binaire": {
+      "chapitre": "binaire",
+      "texte": "Understand bits, the binary number system, and place values as powers of two."
+    },
+    "Convertir un nombre décimal en binaire": {
+      "chapitre": "binaire",
+      "texte": "Convert a number from decimal to binary using place values and powers of two."
+    },
+    "Convertir heures, minutes et secondes": {
+      "chapitre": "vitesse",
+      "texte": "Practice time unit conversion between hours, minutes, and seconds."
+    },
+    "Calculer la vitesse moyenne": {
+      "chapitre": "vitesse",
+      "texte": "Calculate average speed from the total distance covered and the elapsed time."
+    },
+    "Introduction aux circuits électriques": {
+      "chapitre": "electricite",
+      "texte": "Learn electric circuits, open and closed loops, and how a switch controls the current."
+    },
+    "Reconnaître les montages en série et en dérivation": {
+      "chapitre": "electricite",
+      "texte": "Identify components connected in series or in parallel and trace the paths for the current."
+    },
+    "Accorder le sujet et le verbe en anglais": {
+      "chapitre": "presentation present",
+      "texte": "Use the present simple and choose the correct verb form for different subjects, including am, is and are."
+    },
+    "Former une négation au présent simple": {
+      "chapitre": "present",
+      "texte": "Form negative sentences in the present simple with do not or does not and a base verb."
+    },
+    "Questions et réponses avec le verbe « to be »": {
+      "chapitre": "presentation",
+      "texte": "Introduce yourself and practice questions and answers in English with the verb to be."
+    },
+    "Les accords dans le groupe nominal": {
+      "chapitre": "groupe-nominal",
+      "texte": "Learn how gender and number determine the agreement of words in a French noun phrase."
+    },
+    "L’adjectif et ses accords": {
+      "chapitre": "groupe-nominal",
+      "texte": "Learn French adjective agreement with nouns in gender and number, including feminine and plural forms."
+    },
+    "Reconnaître le groupe nominal sujet": {
+      "chapitre": "sujet-verbe",
+      "texte": "Identify the noun phrase functioning as the subject of the verb in a French sentence."
+    },
+    "Accorder le sujet et le verbe": {
+      "chapitre": "sujet-verbe",
+      "texte": "Apply subject and verb agreement in French; choose a singular or plural verb ending."
+    },
+    "Conserver l’égalité dans une équation": {
+      "chapitre": "equations",
+      "texte": "Keep an equation balanced by applying the same operation to both sides."
+    },
+    "Isoler l’inconnue en deux étapes": {
+      "chapitre": "equations",
+      "texte": "Use inverse operations to isolate an unknown and solve a two-step linear equation."
+    },
+    "Traduire un énoncé en équation": {
+      "chapitre": "equations",
+      "texte": "Write an equation from a word problem, choose the unknown and check the answer in context."
+    },
+    "Ordonner une série de valeurs": {
+      "chapitre": "statistiques",
+      "texte": "Sort data values in ascending order without deleting duplicate numbers."
+    }
+  }
+}

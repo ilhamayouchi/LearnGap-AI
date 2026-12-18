@@ -1,0 +1,1378 @@
+{
+  "competences": {
+    "Multiplication Whole Numbers": {
+      "titre": "Multiplication des entiers",
+      "prerequis": [],
+      "rappel": "Écris la multiplication comme une addition répétée. Entraîne-toi avec 4 paquets de 6 puis 7 paquets de 3."
+    },
+    "Equivalent Fractions": {
+      "titre": "Fractions équivalentes",
+      "prerequis": [
+        "Multiplication Whole Numbers"
+      ],
+      "rappel": "Multiplie ou divise le numérateur et le dénominateur par le même nombre non nul. Vérifie que 2/3 = 8/12 et simplifie 10/15."
+    },
+    "Percent Of": {
+      "titre": "Calculer un pourcentage",
+      "prerequis": [
+        "Equivalent Fractions"
+      ],
+      "rappel": "Transforme le taux en fraction sur 100, puis multiplie par la quantité. Essaie avec 20 % de 45."
+    },
+    "Order of Operations All": {
+      "titre": "Priorités opératoires",
+      "prerequis": [
+        "Multiplication Whole Numbers"
+      ],
+      "rappel": "Calcule les parenthèses, puis les produits et quotients, puis les additions et soustractions. Compare 5 + 2 × 6 et (5 + 2) × 6."
+    },
+    "Area Triangle": {
+      "titre": "Aire du triangle",
+      "prerequis": [
+        "Multiplication Whole Numbers"
+      ],
+      "rappel": "Repère une hauteur perpendiculaire à la base choisie, puis divise base × hauteur par 2. Applique la règle à 10 cm et 6 cm."
+    },
+    "Area Trapezoid": {
+      "titre": "Aire du trapèze",
+      "prerequis": [
+        "Area Triangle",
+        "Order of Operations All"
+      ],
+      "rappel": "Additionne les longueurs des bases parallèles, divise par deux, puis multiplie par la hauteur. Essaie avec 8 cm, 14 cm et 5 cm."
+    },
+    "egalite": {
+      "titre": "Conserver une égalité",
+      "rappel": "Fais exactement la même opération aux deux membres. Pour x + 5 = 13, soustrais 5 des deux côtés.",
+      "prerequis": []
+    },
+    "isoler": {
+      "titre": "Isoler l’inconnue",
+      "rappel": "Annule d’abord le terme ajouté ou soustrait, puis divise par le coefficient de x. Essaie 4x + 3 = 19.",
+      "prerequis": [
+        "egalite"
+      ]
+    },
+    "modeliser": {
+      "titre": "Mettre en équation",
+      "rappel": "Donne un nom à l’inconnue, traduis la phrase en égalité, puis vérifie ta réponse dans la situation de départ.",
+      "prerequis": [
+        "isoler"
+      ]
+    },
+    "serie": {
+      "titre": "Ordonner une série",
+      "rappel": "Recopie chaque valeur de la plus petite à la plus grande, en gardant les répétitions. Trie 9, 2, 9, 5.",
+      "prerequis": []
+    },
+    "moyenne": {
+      "titre": "Calculer une moyenne",
+      "rappel": "Additionne chaque valeur, puis divise par le nombre de valeurs. Applique la méthode à 4, 8 et 15.",
+      "prerequis": []
+    },
+    "mediane": {
+      "titre": "Calculer une médiane",
+      "rappel": "Ordonne la série. Prends la valeur centrale si l’effectif est impair, ou la moyenne des deux valeurs centrales s’il est pair.",
+      "prerequis": [
+        "serie"
+      ]
+    },
+    "hypotenuse": {
+      "titre": "Identifier l’hypoténuse",
+      "rappel": "Trace un angle droit et repère le côté d’en face. L’hypoténuse est opposée à l’angle droit et constitue le côté le plus long.",
+      "prerequis": []
+    },
+    "carres": {
+      "titre": "Utiliser les carrés et les racines",
+      "rappel": "Élève un nombre au carré en le multipliant par lui-même. Reconnais ensuite les carrés parfaits comme 25, 36 et 49.",
+      "prerequis": []
+    },
+    "pythagore": {
+      "titre": "Appliquer le théorème de Pythagore",
+      "rappel": "Écris d’abord hypoténuse² = côté₁² + côté₂². Isole le carré de la longueur cherchée, puis prends sa racine carrée.",
+      "prerequis": [
+        "hypotenuse",
+        "carres"
+      ]
+    },
+    "variable-python": {
+      "titre": "Variables",
+      "rappel": "Lis les affectations dans l’ordre. Si une variable reçoit une nouvelle valeur, la dernière affectation détermine sa valeur.",
+      "prerequis": []
+    },
+    "condition-python": {
+      "titre": "Conditions",
+      "rappel": "Évalue d’abord la comparaison, puis suis la branche correspondante. Dans a == b, les deux signes égal servent à comparer.",
+      "prerequis": [
+        "variable-python"
+      ]
+    },
+    "positions-binaires": {
+      "titre": "Poids des bits",
+      "rappel": "Écris 1, 2, 4 et 8 de droite à gauche sous les quatre bits. Vérifie que le bit tout à droite a le poids 1.",
+      "prerequis": []
+    },
+    "conversion-binaire": {
+      "titre": "Conversion en base dix",
+      "rappel": "Additionne uniquement les poids placés sous un 1. Entraîne-toi avec 0101₂ puis 1100₂.",
+      "prerequis": [
+        "positions-binaires"
+      ]
+    },
+    "unites-vitesse": {
+      "titre": "Unités de distance et de durée",
+      "rappel": "Transforme les minutes en heures en divisant par 60. Transforme les kilomètres en mètres en multipliant par 1 000.",
+      "prerequis": []
+    },
+    "vitesse-moyenne": {
+      "titre": "Vitesse moyenne",
+      "rappel": "Divise la distance totale par la durée totale. Pour des kilomètres et des heures, écris le résultat en km/h.",
+      "prerequis": [
+        "unites-vitesse"
+      ]
+    },
+    "boucle-circuit": {
+      "titre": "Circuit ouvert ou fermé",
+      "rappel": "Suis le chemin de la boucle. Si l’interrupteur est ouvert, la boucle est interrompue et le courant ne passe pas dans cette branche.",
+      "prerequis": []
+    },
+    "branches-circuit": {
+      "titre": "Série et dérivation",
+      "rappel": "Compte les chemins possibles. Un circuit en série forme une seule boucle. En dérivation, il existe plusieurs branches.",
+      "prerequis": [
+        "boucle-circuit"
+      ]
+    },
+    "english-be": {
+      "titre": "Formes de to be",
+      "rappel": "Associe I à am et you à are. Entraîne-toi avec I am et You are.",
+      "prerequis": []
+    },
+    "english-intro": {
+      "titre": "Phrases de présentation",
+      "rappel": "Utilise My name is pour le nom, I am … years old pour l’âge et I am from pour l’origine.",
+      "prerequis": [
+        "english-be"
+      ]
+    },
+    "english-present-agreement": {
+      "titre": "Accorder le verbe au présent simple",
+      "rappel": "Garde la base verbale avec I, you, we et they. Pour les verbes de ce cours, ajoute -s avec he, she et it.",
+      "prerequis": []
+    },
+    "english-present-negative": {
+      "titre": "Former la négation au présent",
+      "rappel": "Utilise do not ou does not, puis remets le verbe à sa base. Exemple : She does not play.",
+      "prerequis": [
+        "english-present-agreement"
+      ]
+    },
+    "genre-nombre": {
+      "titre": "Genre et nombre du nom",
+      "rappel": "Repère le nom principal puis son déterminant. Un ou une marque le singulier ; des annonce le pluriel.",
+      "prerequis": []
+    },
+    "accord-adjectif": {
+      "titre": "Accord de l’adjectif",
+      "rappel": "Fais suivre à l’adjectif le genre et le nombre du nom qu’il précise. Compare un cahier bleu et des feuilles bleues.",
+      "prerequis": [
+        "genre-nombre"
+      ]
+    },
+    "reperer-sujet": {
+      "titre": "Repérer le sujet",
+      "rappel": "Repère le verbe conjugué, puis demande qui fait l’action dans ces phrases. Remplace le groupe sujet par il, elle, ils ou elles.",
+      "prerequis": []
+    },
+    "accord-verbe": {
+      "titre": "Accorder le verbe",
+      "rappel": "Une fois le sujet trouvé, conjugue le verbe à la personne et au nombre du sujet. Ne te fie pas au nom le plus proche.",
+      "prerequis": [
+        "reperer-sujet"
+      ]
+    }
+  },
+  "cours": [
+    {
+      "id": "fractions",
+      "titre": "Fractions et pourcentages",
+      "objectif": "Réviser les multiplications et les fractions équivalentes pour calculer une part en pourcentage.",
+      "lecons": [
+        {
+          "titre": "Multiplier des entiers",
+          "texte": "Multiplier revient à répéter une même quantité. Trois paquets de neuf cartes donnent 3 × 9 = 27 cartes."
+        },
+        {
+          "titre": "Transformer une fraction",
+          "texte": "Une fraction garde la même valeur si on multiplie ou divise ses deux termes par un même nombre non nul. Par exemple, 2/5 = 4/10."
+        },
+        {
+          "titre": "Calculer un pourcentage",
+          "texte": "Pour trouver p % d’une quantité, multiplie-la par p/100. Par exemple, 15 % de 60 se calcule par 60 × 15/100 = 9."
+        },
+        {
+          "titre": "Résoudre un problème de réduction",
+          "texte": "Un article coûte 60 €. Les soldes enlèvent 15 % du prix. Calcule la réduction en multipliant 60 par 15/100. Tu obtiens 9 €, puis tu soustrais ces 9 € au prix de départ. Le nouveau prix est 51 €.\nAstuce : une baisse de 15 % laisse 85 % du prix. Les deux méthodes donnent le même résultat."
+        },
+        {
+          "titre": "À toi de jouer : comparer des parts",
+          "texte": "Lina a lu 9 pages sur 12. Sami a lu 2/3 de son livre. Qui a lu la plus grande part de son livre ?\nCorrigé : 9/12 = 3/4 = 9/12, tandis que 2/3 = 8/12. Lina a lu la plus grande part. Ce raisonnement compare des proportions, même si les livres ont des longueurs différentes."
+        }
+      ],
+      "questions": [
+        {
+          "id": "f1",
+          "competence": "Multiplication Whole Numbers",
+          "enonce": "Combien font 6 × 7 ?",
+          "options": [
+            "36",
+            "42",
+            "48"
+          ],
+          "bonneReponse": 1,
+          "explication": "6 × 7 correspond à 7 + 7 + 7 + 7 + 7 + 7, soit 42."
+        },
+        {
+          "id": "f2",
+          "competence": "Multiplication Whole Numbers",
+          "enonce": "Une boîte contient 8 crayons. Combien y a-t-il de crayons dans 4 boîtes ?",
+          "options": [
+            "12",
+            "24",
+            "32"
+          ],
+          "bonneReponse": 2,
+          "explication": "Il faut multiplier le contenu d’une boîte par 4. On obtient 4 × 8 = 32."
+        },
+        {
+          "id": "f3",
+          "competence": "Equivalent Fractions",
+          "enonce": "Quelle fraction est égale à 1/2 ?",
+          "options": [
+            "3/6",
+            "2/3",
+            "1/4"
+          ],
+          "bonneReponse": 0,
+          "explication": "En multipliant le numérateur et le dénominateur par 3, 1/2 devient 3/6."
+        },
+        {
+          "id": "f4",
+          "competence": "Equivalent Fractions",
+          "enonce": "Quelle est la forme simplifiée de 6/8 ?",
+          "options": [
+            "2/3",
+            "3/4",
+            "1/2"
+          ],
+          "bonneReponse": 1,
+          "explication": "6 et 8 sont divisibles par 2. En divisant les deux termes, on obtient 3/4."
+        },
+        {
+          "id": "f5",
+          "competence": "Percent Of",
+          "enonce": "Combien valent 25 % de 80 ?",
+          "options": [
+            "25",
+            "40",
+            "20"
+          ],
+          "bonneReponse": 2,
+          "explication": "25 % = 25/100 = 1/4. Le quart de 80 vaut 20."
+        },
+        {
+          "id": "f6",
+          "competence": "Percent Of",
+          "enonce": "Combien valent 10 % de 150 ?",
+          "options": [
+            "15",
+            "10",
+            "30"
+          ],
+          "bonneReponse": 0,
+          "explication": "10 % = 1/10. Il faut diviser 150 par 10, ce qui donne 15."
+        }
+      ],
+      "matiere": "Mathématiques",
+      "chapitre": "Calcul",
+      "niveau": "5e – 4e",
+      "video": null
+    },
+    {
+      "id": "aires",
+      "titre": "Géométrie et calcul d’aires",
+      "objectif": "Utiliser les priorités de calcul pour déterminer l’aire d’un triangle ou d’un trapèze.",
+      "lecons": [
+        {
+          "titre": "Respecter les priorités",
+          "texte": "Commence par les parenthèses. Effectue ensuite les multiplications et divisions, puis les additions et soustractions. Ainsi, 7 + 2 × 5 = 17."
+        },
+        {
+          "titre": "Calculer l’aire d’un triangle",
+          "texte": "Choisis une base et sa hauteur perpendiculaire. Multiplie leurs longueurs et divise le résultat par deux. L’aire s’exprime en unités carrées."
+        },
+        {
+          "titre": "Calculer l’aire d’un trapèze",
+          "texte": "Additionne les longueurs des deux bases parallèles, divise par deux et multiplie par la hauteur perpendiculaire."
+        },
+        {
+          "titre": "Décomposer une figure",
+          "texte": "Une terrasse a la forme d’un rectangle de 9 m sur 4 m auquel on ajoute un triangle de base 4 m et de hauteur 3 m. L’aire du rectangle vaut 36 m². Celle du triangle vaut 4 × 3 ÷ 2 = 6 m². L’aire totale vaut 42 m².\nTrace une séparation pour t’assurer que les surfaces ne se chevauchent pas."
+        },
+        {
+          "titre": "À toi de jouer : l’aire d’un trapèze",
+          "texte": "Les bases parallèles d’un trapèze mesurent 6 cm et 12 cm. La hauteur perpendiculaire vaut 4 cm. Quelle est l’aire ?\nCorrigé : (6 + 12) ÷ 2 × 4 = 9 × 4 = 36 cm². La hauteur est une distance perpendiculaire, même si un côté oblique est plus long."
+        }
+      ],
+      "questions": [
+        {
+          "id": "g1",
+          "competence": "Order of Operations All",
+          "enonce": "Quel est le résultat de 2 + 3 × 4 ?",
+          "options": [
+            "20",
+            "24",
+            "14"
+          ],
+          "bonneReponse": 2,
+          "explication": "On calcule la multiplication avant l’addition. On obtient 2 + 12 = 14."
+        },
+        {
+          "id": "g2",
+          "competence": "Order of Operations All",
+          "enonce": "Quel est le résultat de (2 + 3) × 4 ?",
+          "options": [
+            "20",
+            "14",
+            "12"
+          ],
+          "bonneReponse": 0,
+          "explication": "Les parenthèses sont prioritaires. On calcule 5 × 4 = 20."
+        },
+        {
+          "id": "g3",
+          "competence": "Area Triangle",
+          "enonce": "Un triangle a une base de 8 cm et une hauteur de 5 cm. Quelle est son aire ?",
+          "options": [
+            "40 cm²",
+            "20 cm²",
+            "13 cm²"
+          ],
+          "bonneReponse": 1,
+          "explication": "L’aire du triangle est la moitié du produit de la base par la hauteur, soit 8 × 5 ÷ 2 = 20 cm²."
+        },
+        {
+          "id": "g4",
+          "competence": "Area Triangle",
+          "enonce": "Quel segment représente la hauteur associée à une base ?",
+          "options": [
+            "Un segment parallèle à la base",
+            "Le côté le plus long",
+            "Le segment perpendiculaire à la droite de la base depuis le sommet opposé"
+          ],
+          "bonneReponse": 2,
+          "explication": "La hauteur part du sommet opposé et arrive à angle droit sur la droite qui porte la base."
+        },
+        {
+          "id": "g5",
+          "competence": "Area Trapezoid",
+          "enonce": "Les bases parallèles d’un trapèze mesurent 4 et 10 cm. Sa hauteur vaut 3 cm. Quelle est son aire ?",
+          "options": [
+            "42 cm²",
+            "21 cm²",
+            "17 cm²"
+          ],
+          "bonneReponse": 1,
+          "explication": "On fait la moyenne des bases, puis on multiplie par la hauteur. (4 + 10) × 3 ÷ 2 = 21 cm²."
+        },
+        {
+          "id": "g6",
+          "competence": "Area Trapezoid",
+          "enonce": "Si on double uniquement la hauteur d’un trapèze, que devient son aire ?",
+          "options": [
+            "Elle double",
+            "Elle est multipliée par 4",
+            "Elle reste égale"
+          ],
+          "bonneReponse": 0,
+          "explication": "Pour des bases fixes, l’aire est proportionnelle à la hauteur. Doubler la hauteur double l’aire."
+        }
+      ],
+      "matiere": "Mathématiques",
+      "chapitre": "Géométrie",
+      "niveau": "5e – 4e",
+      "video": null
+    },
+    {
+      "id": "equations",
+      "titre": "Équations du premier degré",
+      "objectif": "Isoler une inconnue et traduire un problème en équation.",
+      "matiere": "Mathématiques",
+      "chapitre": "Algèbre",
+      "niveau": "4e – 3e",
+      "video": null,
+      "lecons": [
+        {
+          "titre": "Conserver l’égalité",
+          "texte": "Une équation affirme que ses deux membres ont la même valeur. Pour conserver cette égalité, ajoute ou soustrais le même nombre aux deux membres. Tu peux aussi multiplier ou diviser les deux membres par un même nombre non nul."
+        },
+        {
+          "titre": "Isoler la lettre",
+          "texte": "Dans 5x − 2 = 18, ajoute 2 des deux côtés pour obtenir 5x = 20. Divise ensuite par 5 pour trouver x = 4. Vérifie en remplaçant x dans l’équation de départ."
+        },
+        {
+          "titre": "Traduire un énoncé",
+          "texte": "Un prix x augmenté de 7 € donne 22 €. Écris x + 7 = 22. Tu trouves x = 15 €, puis tu vérifies que 15 + 7 = 22."
+        },
+        {
+          "titre": "Vérifier une solution",
+          "texte": "Pour 4x − 7 = 17, ajoute 7 aux deux membres, puis divise par 4. Tu obtiens x = 6. Remplace ensuite x par 6 dans l’égalité de départ : 4 × 6 − 7 = 24 − 7 = 17. Cette vérification repère les erreurs de signe."
+        },
+        {
+          "titre": "À toi de jouer : un tarif fixe",
+          "texte": "Un club demande 5 € d’inscription et 4 € par séance. Noura a payé 29 €. Combien de séances a-t-elle suivies ?\nCorrigé : avec n pour le nombre de séances, 5 + 4n = 29. Alors 4n = 24 et n = 6. Vérifie : 5 + 4 × 6 = 29."
+        }
+      ],
+      "questions": [
+        {
+          "id": "e1",
+          "competence": "egalite",
+          "enonce": "Pour passer de x + 9 = 17 à x = 8, que fait-on ?",
+          "options": [
+            "On soustrait 9 aux deux membres",
+            "On ajoute 9 aux deux membres",
+            "On soustrait 17 aux deux membres"
+          ],
+          "bonneReponse": 0,
+          "explication": "Soustraire 9 aux deux membres laisse x à gauche et donne 17 − 9 = 8 à droite."
+        },
+        {
+          "id": "e2",
+          "competence": "egalite",
+          "enonce": "Quelle égalité obtient-on en ajoutant 4 aux deux membres de x − 4 = 6 ?",
+          "options": [
+            "x = 2",
+            "x = 10",
+            "x = 24"
+          ],
+          "bonneReponse": 1,
+          "explication": "On obtient x − 4 + 4 = 6 + 4, donc x = 10."
+        },
+        {
+          "id": "e3",
+          "competence": "isoler",
+          "enonce": "Résous 3x + 5 = 20.",
+          "options": [
+            "x = 15",
+            "x = 8",
+            "x = 5"
+          ],
+          "bonneReponse": 2,
+          "explication": "Soustrais 5 pour obtenir 3x = 15, puis divise les deux membres par 3."
+        },
+        {
+          "id": "e4",
+          "competence": "isoler",
+          "enonce": "Résous 7x = 42.",
+          "options": [
+            "x = 6",
+            "x = 7",
+            "x = 35"
+          ],
+          "bonneReponse": 0,
+          "explication": "Divise les deux membres par 7. 42 ÷ 7 = 6."
+        },
+        {
+          "id": "e5",
+          "competence": "modeliser",
+          "enonce": "Trois carnets au même prix x et une règle à 2 € coûtent 14 €. Quelle équation convient ?",
+          "options": [
+            "x + 3 + 2 = 14",
+            "3x + 2 = 14",
+            "3(x + 2) = 14"
+          ],
+          "bonneReponse": 1,
+          "explication": "Les trois carnets coûtent 3x. Ajoute une seule fois les 2 € de la règle."
+        },
+        {
+          "id": "e6",
+          "competence": "modeliser",
+          "enonce": "Le double d’un nombre, augmenté de 1, vaut 19. Quel est ce nombre ?",
+          "options": [
+            "10",
+            "18",
+            "9"
+          ],
+          "bonneReponse": 2,
+          "explication": "Écris 2x + 1 = 19, donc 2x = 18 et x = 9."
+        }
+      ]
+    },
+    {
+      "id": "statistiques",
+      "titre": "Moyenne et médiane",
+      "objectif": "Organiser des données et choisir le bon indicateur pour les résumer.",
+      "matiere": "Mathématiques",
+      "chapitre": "Statistiques",
+      "niveau": "4e – 3e",
+      "video": {
+        "youtubeId": "aO3pb-FEsbk",
+        "titre": "Calculer une moyenne, une médiane et une étendue",
+        "auteur": "Yvan Monka · Maths et Tiques"
+      },
+      "lecons": [
+        {
+          "titre": "Ordonner les valeurs",
+          "texte": "Pour trier 7, 3, 9, 3, écris 3, 3, 7, 9. Garde les deux occurrences de 3. L’effectif total reste 4."
+        },
+        {
+          "titre": "Calculer la moyenne",
+          "texte": "La moyenne de 3, 5 et 10 est (3 + 5 + 10) ÷ 3 = 6. Une valeur très grande ou très petite peut déplacer la moyenne."
+        },
+        {
+          "titre": "Trouver la médiane",
+          "texte": "Dans une série ordonnée de 5 valeurs, prends la troisième. Avec 4 valeurs, calcule la moyenne de la deuxième et de la troisième. Exemple : 2, 4, 8, 10 donne une médiane de 6."
+        },
+        {
+          "titre": "Comparer moyenne et médiane",
+          "texte": "Dans la série 4, 5, 5, 6, 20, la médiane est 5. La moyenne vaut (4 + 5 + 5 + 6 + 20) ÷ 5 = 8. Le 20 fait monter la moyenne, tandis que la médiane reste la valeur centrale de la série rangée."
+        },
+        {
+          "titre": "À toi de jouer : quatre mesures",
+          "texte": "On mesure 11, 7, 9 et 5 secondes. Calcule la moyenne et la médiane.\nCorrigé : range les mesures 5, 7, 9, 11. La médiane vaut (7 + 9) ÷ 2 = 8 secondes. La moyenne vaut (5 + 7 + 9 + 11) ÷ 4 = 8 secondes. Les deux valeurs coïncident ici."
+        }
+      ],
+      "questions": [
+        {
+          "id": "s1",
+          "competence": "serie",
+          "enonce": "Quelle est la série 8, 3, 5, 3 rangée dans l’ordre croissant ?",
+          "options": [
+            "3, 5, 8",
+            "3, 3, 5, 8",
+            "8, 5, 3, 3"
+          ],
+          "bonneReponse": 1,
+          "explication": "Range du plus petit au plus grand et écris les deux 3."
+        },
+        {
+          "id": "s2",
+          "competence": "serie",
+          "enonce": "Combien de valeurs contient la série 1, 4, 4, 7, 9 ?",
+          "options": [
+            "4",
+            "9",
+            "5"
+          ],
+          "bonneReponse": 2,
+          "explication": "Il y a cinq valeurs. Les deux occurrences de 4 comptent chacune."
+        },
+        {
+          "id": "s3",
+          "competence": "moyenne",
+          "enonce": "Quelle est la moyenne de 2, 8 et 14 ?",
+          "options": [
+            "8",
+            "7",
+            "24"
+          ],
+          "bonneReponse": 0,
+          "explication": "La somme vaut 24 et la série contient trois valeurs. 24 ÷ 3 = 8."
+        },
+        {
+          "id": "s4",
+          "competence": "moyenne",
+          "enonce": "Quatre notes ont pour somme 52. Quelle est leur moyenne ?",
+          "options": [
+            "48",
+            "13",
+            "14"
+          ],
+          "bonneReponse": 1,
+          "explication": "Divise la somme par le nombre de notes. 52 ÷ 4 = 13."
+        },
+        {
+          "id": "s5",
+          "competence": "mediane",
+          "enonce": "Quelle est la médiane de 8, 2, 9, 5, 4 ?",
+          "options": [
+            "4",
+            "8",
+            "5"
+          ],
+          "bonneReponse": 2,
+          "explication": "Une fois triée, la série donne 2, 4, 5, 8, 9. La troisième valeur est 5."
+        },
+        {
+          "id": "s6",
+          "competence": "mediane",
+          "enonce": "Quelle est la médiane de 1, 3, 7, 12 ?",
+          "options": [
+            "5",
+            "7",
+            "3"
+          ],
+          "bonneReponse": 0,
+          "explication": "Les deux valeurs centrales sont 3 et 7. Leur moyenne vaut 5."
+        }
+      ]
+    },
+    {
+      "id": "pythagore",
+      "titre": "Théorème de Pythagore",
+      "objectif": "Calculer une longueur dans un triangle rectangle.",
+      "matiere": "Mathématiques",
+      "chapitre": "Géométrie",
+      "niveau": "4e",
+      "video": {
+        "youtubeId": "9CIh6GGVu_w",
+        "titre": "Calculer une longueur avec le théorème de Pythagore",
+        "auteur": "Yvan Monka · Maths et Tiques"
+      },
+      "lecons": [
+        {
+          "titre": "Repérer le côté opposé à l’angle droit",
+          "texte": "Dans un triangle ABC rectangle en A, le côté BC est l’hypoténuse. Les côtés AB et AC forment l’angle droit."
+        },
+        {
+          "titre": "Utiliser les carrés",
+          "texte": "Le carré de 9 vaut 81. La racine carrée de 81 vaut 9. Le passage du carré à la longueur se fait avec la racine carrée positive."
+        },
+        {
+          "titre": "Calculer une longueur",
+          "texte": "Dans un triangle ABC rectangle en A, BC² = AB² + AC². Si BC = 10 cm et AB = 6 cm, AC² = 100 − 36 = 64. La longueur AC vaut 8 cm."
+        },
+        {
+          "titre": "Choisir entre addition et soustraction",
+          "texte": "Si tu cherches l’hypoténuse, additionne les carrés des deux côtés de l’angle droit. Si tu cherches un des côtés de l’angle droit, soustrais le carré du côté connu au carré de l’hypoténuse. Dans les deux cas, prends ensuite la racine carrée."
+        },
+        {
+          "titre": "À toi de jouer : une diagonale",
+          "texte": "Un rectangle mesure 9 cm de long et 12 cm de large. Calcule la longueur de sa diagonale.\nCorrigé : la diagonale est l’hypoténuse du triangle formé par deux côtés perpendiculaires. Son carré vaut 9² + 12² = 225. La racine carrée de 225 vaut 15, donc la diagonale mesure 15 cm."
+        }
+      ],
+      "questions": [
+        {
+          "id": "p1",
+          "competence": "hypotenuse",
+          "enonce": "Le triangle ABC est rectangle en B. Quelle est son hypoténuse ?",
+          "options": [
+            "AB",
+            "BC",
+            "AC"
+          ],
+          "bonneReponse": 2,
+          "explication": "L’hypoténuse est opposée au sommet B. Il s’agit du segment AC."
+        },
+        {
+          "id": "p2",
+          "competence": "hypotenuse",
+          "enonce": "Comment reconnaître l’hypoténuse ?",
+          "options": [
+            "Elle touche toujours l’angle droit",
+            "Elle est opposée à l’angle droit",
+            "Elle est toujours verticale"
+          ],
+          "bonneReponse": 1,
+          "explication": "Dans un triangle rectangle, l’hypoténuse fait face à l’angle droit."
+        },
+        {
+          "id": "p3",
+          "competence": "carres",
+          "enonce": "Que vaut 12² ?",
+          "options": [
+            "144",
+            "24",
+            "124"
+          ],
+          "bonneReponse": 0,
+          "explication": "12² signifie 12 × 12, soit 144."
+        },
+        {
+          "id": "p4",
+          "competence": "carres",
+          "enonce": "Quelle est la racine carrée de 121 ?",
+          "options": [
+            "12",
+            "11",
+            "60,5"
+          ],
+          "bonneReponse": 1,
+          "explication": "11 × 11 = 121. La racine carrée positive vaut 11."
+        },
+        {
+          "id": "p5",
+          "competence": "pythagore",
+          "enonce": "Les côtés de l’angle droit mesurent 5 et 12 cm. Quelle est la longueur de l’hypoténuse ?",
+          "options": [
+            "17 cm",
+            "7 cm",
+            "13 cm"
+          ],
+          "bonneReponse": 2,
+          "explication": "Son carré est 5² + 12² = 169. La racine carrée de 169 vaut 13."
+        },
+        {
+          "id": "p6",
+          "competence": "pythagore",
+          "enonce": "L’hypoténuse mesure 17 cm et un autre côté 8 cm. Combien mesure le troisième côté ?",
+          "options": [
+            "15 cm",
+            "9 cm",
+            "25 cm"
+          ],
+          "bonneReponse": 0,
+          "explication": "Le carré de la longueur cherchée vaut 17² − 8² = 225, donc la longueur vaut 15 cm."
+        }
+      ]
+    },
+    {
+      "id": "python-bases",
+      "titre": "Variables et conditions en Python",
+      "matiere": "Informatique",
+      "chapitre": "Programmation",
+      "niveau": "Débutant",
+      "objectif": "Stocker une valeur et choisir quelle instruction exécuter.",
+      "lecons": [
+        {
+          "titre": "Stocker une valeur",
+          "texte": "En Python, points = 3 associe la valeur 3 au nom points. Une affectation comme points = points + 2 lit la valeur actuelle, ajoute 2, puis stocke le résultat. Après ces deux lignes, points vaut 5."
+        },
+        {
+          "titre": "Choisir une branche",
+          "texte": "Une instruction if teste une condition. Si le test est vrai, le bloc indenté sous if s’exécute. Sinon, le bloc sous else s’exécute s’il existe. Par exemple, si age vaut 12, le test age >= 10 est vrai."
+        },
+        {
+          "titre": "Comparer deux valeurs",
+          "texte": "Le signe = affecte une valeur. L’expression == compare deux valeurs. La comparaison 4 == 4 est vraie ; 4 == 7 est fausse."
+        },
+        {
+          "titre": "Lire un programme ligne par ligne",
+          "texte": "Considère ce programme :\npoints = 4\npoints = points + 3\nif points >= 7:\n    print(\"réussi\")\nelse:\n    print(\"à revoir\")\nLa variable prend successivement les valeurs 4 et 7. Le test est vrai, donc le programme affiche « réussi ». L’indentation indique à quel bloc appartient chaque ligne."
+        },
+        {
+          "titre": "À toi de jouer : tester la limite",
+          "texte": "Une condition accepte une valeur avec seuil > 10. Que se passe-t-il quand seuil vaut 10 ? Comment inclure la valeur 10 ?\nCorrigé : 10 > 10 est faux. Pour accepter 10, écris seuil >= 10. Teste 9, 10 et 11 pour vérifier la limite."
+        }
+      ],
+      "questions": [
+        {
+          "id": "ip1",
+          "competence": "variable-python",
+          "enonce": "Après score = 6 puis score = score + 2, que vaut score ?",
+          "options": [
+            "6",
+            "8",
+            "2"
+          ],
+          "bonneReponse": 1,
+          "explication": "La deuxième ligne lit 6, ajoute 2 et stocke 8 dans score."
+        },
+        {
+          "id": "ip2",
+          "competence": "variable-python",
+          "enonce": "Après prix = 12 puis prix = 9, quelle valeur contient prix ?",
+          "options": [
+            "9",
+            "12",
+            "21"
+          ],
+          "bonneReponse": 0,
+          "explication": "La dernière affectation remplace 12 par 9."
+        },
+        {
+          "id": "ip3",
+          "competence": "condition-python",
+          "enonce": "Si age vaut 9, le test age >= 10 est…",
+          "options": [
+            "vrai",
+            "impossible à calculer",
+            "faux"
+          ],
+          "bonneReponse": 2,
+          "explication": "9 est inférieur à 10. Le test est donc faux."
+        },
+        {
+          "id": "ip4",
+          "competence": "condition-python",
+          "enonce": "Quel symbole compare deux valeurs pour vérifier qu’elles sont égales ?",
+          "options": [
+            "=",
+            "==",
+            ">="
+          ],
+          "bonneReponse": 1,
+          "explication": "On utilise == pour comparer. Le signe = sert à affecter une valeur."
+        }
+      ],
+      "video": null
+    },
+    {
+      "id": "binaire",
+      "titre": "Comprendre le binaire",
+      "matiere": "Informatique",
+      "chapitre": "Données numériques",
+      "niveau": "Débutant",
+      "objectif": "Lire les bits et convertir de petits nombres binaires.",
+      "lecons": [
+        {
+          "titre": "Bits et positions",
+          "texte": "Un bit peut prendre la valeur 0 ou 1. Dans un nombre binaire de quatre bits, les positions valent 8, 4, 2 et 1 de gauche à droite. Chaque position vaut le double de celle à sa droite."
+        },
+        {
+          "titre": "Convertir en base dix",
+          "texte": "Pour convertir 1010₂, on garde les poids 8 et 2, qui correspondent aux bits valant 1. On obtient 10 en base dix."
+        },
+        {
+          "titre": "Écrire un petit nombre",
+          "texte": "Pour écrire 6 en binaire sur quatre bits, décompose 6 en 4 + 2. Mets un 1 aux positions de poids 4 et 2. Le résultat est 0110₂."
+        },
+        {
+          "titre": "Remplir un tableau de positions",
+          "texte": "Sous les quatre bits, écris les poids 8, 4, 2, 1. Pour 1110₂, garde 8, 4 et 2. Il reste 8 + 4 + 2 = 14. Ajouter un zéro à gauche, comme dans 01110₂, ne change pas le nombre."
+        },
+        {
+          "titre": "À toi de jouer : aller dans les deux sens",
+          "texte": "Convertis 1011₂ en décimal, puis écris 12 sur quatre bits.\nCorrigé : 1011₂ vaut 8 + 2 + 1 = 11. Pour 12, choisis 8 + 4, donc 1100₂. Vérifie en reconvertissant 1100₂ en base dix."
+        }
+      ],
+      "questions": [
+        {
+          "id": "ib1",
+          "competence": "positions-binaires",
+          "enonce": "Quel est le poids de la position tout à droite ?",
+          "options": [
+            "0",
+            "2",
+            "1"
+          ],
+          "bonneReponse": 2,
+          "explication": "La position tout à droite a le poids 1."
+        },
+        {
+          "id": "ib2",
+          "competence": "positions-binaires",
+          "enonce": "Sur quatre bits, quel poids occupe la position tout à gauche ?",
+          "options": [
+            "8",
+            "4",
+            "16"
+          ],
+          "bonneReponse": 0,
+          "explication": "Les poids de droite à gauche sont 1, 2, 4, puis 8."
+        },
+        {
+          "id": "ib3",
+          "competence": "conversion-binaire",
+          "enonce": "Que vaut 1001₂ en base dix ?",
+          "options": [
+            "5",
+            "9",
+            "10"
+          ],
+          "bonneReponse": 1,
+          "explication": "Les bits actifs correspondent à 8 et 1. Leur somme vaut 9."
+        },
+        {
+          "id": "ib4",
+          "competence": "conversion-binaire",
+          "enonce": "Quelle écriture binaire à quatre bits représente 7 ?",
+          "options": [
+            "0110₂",
+            "1000₂",
+            "0111₂"
+          ],
+          "bonneReponse": 2,
+          "explication": "7 se décompose en 4 + 2 + 1, ce qui correspond à 0111₂."
+        }
+      ],
+      "video": null
+    },
+    {
+      "id": "vitesse",
+      "titre": "Distance, durée et vitesse",
+      "matiere": "Physique",
+      "chapitre": "Mouvement",
+      "niveau": "Collège",
+      "objectif": "Calculer une vitesse moyenne avec des unités compatibles.",
+      "lecons": [
+        {
+          "titre": "Lire les unités",
+          "texte": "Une durée de 60 minutes vaut une heure. Pour convertir 15 minutes en heures, calcule 15 ÷ 60 = 0,25 h. Une distance de 2,5 km vaut 2 500 m."
+        },
+        {
+          "titre": "Calculer une vitesse moyenne",
+          "texte": "La vitesse moyenne se calcule par v = d ÷ t. Un vélo qui parcourt 30 km en 2 h a une vitesse moyenne de 15 km/h."
+        },
+        {
+          "titre": "Convertir avant de diviser",
+          "texte": "Pour une marche de 3 km en 45 minutes, convertis d’abord 45 minutes en 0,75 h. La vitesse moyenne est 3 ÷ 0,75 = 4 km/h."
+        },
+        {
+          "titre": "Retrouver une distance ou une durée",
+          "texte": "De v = d ÷ t, on déduit d = v × t et t = d ÷ v. À 18 km/h pendant 0,5 h, un vélo parcourt 18 × 0,5 = 9 km. Pour parcourir 9 km à cette vitesse, il lui faut 9 ÷ 18 = 0,5 h."
+        },
+        {
+          "titre": "À toi de jouer : garder les unités cohérentes",
+          "texte": "Une personne marche 6 km en 1 h 30 min. Quelle est sa vitesse moyenne ?\nCorrigé : 30 min vaut 0,5 h. La durée totale est donc 1,5 h et la vitesse vaut 6 ÷ 1,5 = 4 km/h. On ne calcule pas avec 1,30 h."
+        }
+      ],
+      "questions": [
+        {
+          "id": "pv1",
+          "competence": "unites-vitesse",
+          "enonce": "Combien d’heures valent 30 minutes ?",
+          "options": [
+            "0,3 h",
+            "0,5 h",
+            "3 h"
+          ],
+          "bonneReponse": 1,
+          "explication": "30 ÷ 60 = 0,5. Une demi-heure vaut 0,5 h."
+        },
+        {
+          "id": "pv2",
+          "competence": "unites-vitesse",
+          "enonce": "Combien de mètres valent 1,2 km ?",
+          "options": [
+            "120 m",
+            "12 000 m",
+            "1 200 m"
+          ],
+          "bonneReponse": 2,
+          "explication": "Un kilomètre vaut 1 000 m, donc 1,2 km vaut 1 200 m."
+        },
+        {
+          "id": "pv3",
+          "competence": "vitesse-moyenne",
+          "enonce": "Un cycliste fait 36 km en 3 h. Quelle est sa vitesse moyenne ?",
+          "options": [
+            "12 km/h",
+            "33 km/h",
+            "108 km/h"
+          ],
+          "bonneReponse": 0,
+          "explication": "On divise 36 km par 3 h, ce qui donne 12 km/h."
+        },
+        {
+          "id": "pv4",
+          "competence": "vitesse-moyenne",
+          "enonce": "Un élève parcourt 2 km en 30 minutes. Quelle est sa vitesse moyenne ?",
+          "options": [
+            "2 km/h",
+            "4 km/h",
+            "6 km/h"
+          ],
+          "bonneReponse": 1,
+          "explication": "30 minutes valent 0,5 h. On calcule donc 2 ÷ 0,5 = 4 km/h."
+        }
+      ],
+      "video": null
+    },
+    {
+      "id": "circuits",
+      "titre": "Circuits électriques simples",
+      "matiere": "Physique",
+      "chapitre": "Électricité",
+      "niveau": "Collège",
+      "objectif": "Repérer une boucle fermée et différencier série et dérivation.",
+      "lecons": [
+        {
+          "titre": "Identifier la boucle",
+          "texte": "Dans un circuit simple, le courant circule lorsqu’une boucle relie les deux bornes du générateur. Un interrupteur ouvert interrompt le chemin. Un interrupteur fermé rétablit le chemin."
+        },
+        {
+          "titre": "Branchement en série",
+          "texte": "Dans un circuit en série, les composants sont placés les uns à la suite des autres dans la même boucle. Si on retire l’une des deux lampes, on ouvre cette boucle et l’autre lampe s’éteint."
+        },
+        {
+          "titre": "Branchement en dérivation",
+          "texte": "Deux lampes en dérivation appartiennent à des branches distinctes. Si une seule branche s’ouvre et que l’autre reste fermée, la lampe de l’autre branche peut rester allumée."
+        },
+        {
+          "titre": "Lire un schéma de circuit",
+          "texte": "Commence à une borne du générateur. Suis les traits du schéma jusqu’à l’autre borne. Si tu dois franchir un interrupteur ouvert, ce chemin est interrompu. Si le schéma se divise à un nœud, examine chaque branche indépendamment."
+        },
+        {
+          "titre": "À toi de jouer : prévoir quelles lampes s’éteignent",
+          "texte": "Deux lampes A et B sont sur des branches différentes. Un interrupteur placé uniquement sur la branche de A s’ouvre. La branche de B reste fermée. Que se passe-t-il ?\nCorrigé : A s’éteint, et B peut rester allumée. Un interrupteur placé sur la partie commune couperait les deux branches."
+        }
+      ],
+      "questions": [
+        {
+          "id": "pc1",
+          "competence": "boucle-circuit",
+          "enonce": "Un interrupteur est ouvert dans un circuit à une lampe. Que fait la lampe ?",
+          "options": [
+            "Elle s’allume",
+            "Elle clignote toujours",
+            "Elle reste éteinte"
+          ],
+          "bonneReponse": 2,
+          "explication": "L’interrupteur ouvert interrompt la seule boucle. La lampe reste éteinte."
+        },
+        {
+          "id": "pc2",
+          "competence": "boucle-circuit",
+          "enonce": "Dans ce circuit simple, que fait la fermeture de l’interrupteur ?",
+          "options": [
+            "Elle rétablit le chemin du courant",
+            "Elle retire le générateur",
+            "Elle crée une deuxième lampe"
+          ],
+          "bonneReponse": 0,
+          "explication": "Un interrupteur fermé permet de compléter la boucle."
+        },
+        {
+          "id": "pc3",
+          "competence": "branches-circuit",
+          "enonce": "Deux lampes placées l’une après l’autre dans une seule boucle sont…",
+          "options": [
+            "en dérivation",
+            "en série",
+            "dans deux circuits indépendants"
+          ],
+          "bonneReponse": 1,
+          "explication": "Une seule boucle avec les composants à la suite correspond à un montage en série."
+        },
+        {
+          "id": "pc4",
+          "competence": "branches-circuit",
+          "enonce": "Deux lampes sont sur des branches distinctes. Une branche s’ouvre et l’autre reste fermée. Que peut-on observer ?",
+          "options": [
+            "La deuxième lampe peut rester allumée",
+            "La deuxième lampe s’éteint toujours",
+            "Les deux branches deviennent la même boucle"
+          ],
+          "bonneReponse": 0,
+          "explication": "La deuxième branche reste fermée. Son courant peut continuer à circuler."
+        }
+      ],
+      "video": null
+    },
+    {
+      "id": "english-introductions",
+      "titre": "Se présenter en anglais",
+      "matiere": "Anglais",
+      "chapitre": "Expression orale",
+      "niveau": "A1",
+      "objectif": "Donner son nom, son âge et son origine avec des phrases courtes.",
+      "lecons": [
+        {
+          "titre": "Demander et donner son nom",
+          "texte": "What is your name? signifie « Comment t’appelles-tu ? ». Pour répondre, dis My name is Lina ou I am Lina."
+        },
+        {
+          "titre": "Donner son âge",
+          "texte": "Have sert à exprimer la possession. Pour l’âge, on utilise to be : I am thirteen years old signifie « J’ai treize ans »."
+        },
+        {
+          "titre": "Parler de son origine",
+          "texte": "Where are you from? signifie « D’où viens-tu ? ». Tu peux répondre I am from Morocco, qui signifie « Je viens du Maroc »."
+        },
+        {
+          "titre": "S’entraîner avec un dialogue",
+          "texte": "A: Hi! What’s your name?\nB: My name is Sara. What’s your name?\nA: I’m Adam. Where are you from?\nB: I’m from Morocco.\nÀ l’oral, I’m remplace I am et What’s remplace What is. Lis les deux rôles, puis change les prénoms et le pays."
+        },
+        {
+          "titre": "À toi de jouer : préparer trois phrases",
+          "texte": "Présente un personnage nommé Alex, âgé de 14 ans et originaire du Canada.\nExemple de réponse : My name is Alex. I’m fourteen years old. I’m from Canada. Vérifie que la phrase sur l’âge utilise am et que la phrase sur l’origine utilise from."
+        }
+      ],
+      "questions": [
+        {
+          "id": "ei1",
+          "competence": "english-be",
+          "enonce": "Complète : I ___ Lina.",
+          "options": [
+            "are",
+            "am",
+            "is"
+          ],
+          "bonneReponse": 1,
+          "explication": "Avec I, on utilise am : I am Lina."
+        },
+        {
+          "id": "ei2",
+          "competence": "english-be",
+          "enonce": "Complète : You ___ my friend.",
+          "options": [
+            "is",
+            "am",
+            "are"
+          ],
+          "bonneReponse": 2,
+          "explication": "Avec you, on utilise are : You are my friend."
+        },
+        {
+          "id": "ei3",
+          "competence": "english-intro",
+          "enonce": "Comment dire « J’ai douze ans » en anglais ?",
+          "options": [
+            "I am twelve years old.",
+            "I have twelve years.",
+            "I am from twelve."
+          ],
+          "bonneReponse": 0,
+          "explication": "Pour l’âge, on utilise I am suivi de l’âge et de years old."
+        },
+        {
+          "id": "ei4",
+          "competence": "english-intro",
+          "enonce": "Quelle réponse convient à « Where are you from? » ?",
+          "options": [
+            "I am twelve.",
+            "I am from Morocco.",
+            "My name is Adam."
+          ],
+          "bonneReponse": 1,
+          "explication": "La question porte sur l’origine. I am from Morocco indique le pays d’origine."
+        }
+      ],
+      "video": null
+    },
+    {
+      "id": "english-present",
+      "titre": "Les habitudes au présent simple",
+      "matiere": "Anglais",
+      "chapitre": "Grammaire",
+      "niveau": "A1 – A2",
+      "objectif": "Décrire une habitude et former une phrase négative.",
+      "lecons": [
+        {
+          "titre": "Décrire une habitude",
+          "texte": "Le présent simple sert notamment à parler d’habitudes. I read every day signifie « Je lis tous les jours ». She reads every day a le même sens à la troisième personne."
+        },
+        {
+          "titre": "Choisir la terminaison",
+          "texte": "Avec I, you, we et they, on écrit play. Avec he, she et it, le verbe play devient plays. Certains verbes suivent d’autres modèles : go devient goes."
+        },
+        {
+          "titre": "Former une négation",
+          "texte": "On écrit I do not play, ou I don’t play. Avec he, she ou it, on utilise does not ou doesn’t : She does not play. Après does not, le verbe reste à la base."
+        },
+        {
+          "titre": "Poser une question sur une habitude",
+          "texte": "Avec I, you, we et they, commence la question par do : Do you play tennis? Avec he, she et it, commence par does : Does she play tennis? Après does, garde la base play. La terminaison de la troisième personne est déjà portée par does."
+        },
+        {
+          "titre": "À toi de jouer : transformer une phrase",
+          "texte": "Transforme She walks to school en question, puis en phrase négative.\nCorrigé : Does she walk to school? She does not walk to school. Dans les deux phrases, on écrit walk après does."
+        }
+      ],
+      "questions": [
+        {
+          "id": "ep1",
+          "competence": "english-present-agreement",
+          "enonce": "Complète : She ___ tennis on Monday.",
+          "options": [
+            "play",
+            "plays",
+            "playing"
+          ],
+          "bonneReponse": 1,
+          "explication": "Avec she, play prend un -s au présent simple : She plays."
+        },
+        {
+          "id": "ep2",
+          "competence": "english-present-agreement",
+          "enonce": "Complète : They ___ every day.",
+          "options": [
+            "reads",
+            "is reading",
+            "read"
+          ],
+          "bonneReponse": 2,
+          "explication": "Avec they, le verbe reste à sa base : They read."
+        },
+        {
+          "id": "ep3",
+          "competence": "english-present-negative",
+          "enonce": "Quelle est la forme négative de « I play » ?",
+          "options": [
+            "I do not play.",
+            "I does not play.",
+            "I do not plays."
+          ],
+          "bonneReponse": 0,
+          "explication": "Avec I, on utilise do not suivi du verbe à sa base."
+        },
+        {
+          "id": "ep4",
+          "competence": "english-present-negative",
+          "enonce": "Quelle phrase est correcte ?",
+          "options": [
+            "He do not read.",
+            "He does not read.",
+            "He does not reads."
+          ],
+          "bonneReponse": 1,
+          "explication": "Avec he, utilise does not, puis read sans -s."
+        }
+      ],
+      "video": null
+    },
+    {
+      "id": "accords",
+      "titre": "Les accords dans le groupe nominal",
+      "matiere": "Français",
+      "chapitre": "Orthographe",
+      "niveau": "Collège",
+      "objectif": "Faire accorder le déterminant et l’adjectif avec le nom.",
+      "lecons": [
+        {
+          "titre": "Repérer le nom principal",
+          "texte": "Dans une petite maison blanche, le nom principal est maison. C’est un nom féminin au singulier. Les mots petite et blanche donnent des précisions sur ce nom."
+        },
+        {
+          "titre": "Accorder au féminin et au pluriel",
+          "texte": "L’adjectif s’accorde avec le nom. On écrit un chat noir, une chatte noire, des chats noirs et des chattes noires."
+        },
+        {
+          "titre": "Vérifier tout le groupe",
+          "texte": "Quand tu passes un groupe du singulier au pluriel, vérifie le déterminant, le nom et l’adjectif. Par exemple, une lampe verte devient des lampes vertes."
+        },
+        {
+          "titre": "Trouver la chaîne des accords",
+          "texte": "Dans ces petites fleurs jaunes, fleurs indique que le groupe est féminin pluriel. Le déterminant ces indique le pluriel et les adjectifs petites et jaunes s’accordent avec fleurs. Souligne le nom avant de vérifier les terminaisons qui l’entourent."
+        },
+        {
+          "titre": "À toi de jouer : passer au pluriel",
+          "texte": "Mets au pluriel : une petite bouteille bleue.\nCorrigé : des petites bouteilles bleues. Le déterminant passe à des. Le nom et les deux adjectifs prennent la marque du pluriel."
+        }
+      ],
+      "questions": [
+        {
+          "id": "fa1",
+          "competence": "genre-nombre",
+          "enonce": "Quel est le nom principal dans « des grandes tables » ?",
+          "options": [
+            "des",
+            "grandes",
+            "tables"
+          ],
+          "bonneReponse": 2,
+          "explication": "Tables désigne les objets. Grandes est l’adjectif qui précise le nom."
+        },
+        {
+          "id": "fa2",
+          "competence": "genre-nombre",
+          "enonce": "Quel est le genre et le nombre de « souris » dans « une souris » ?",
+          "options": [
+            "Féminin singulier",
+            "Féminin pluriel",
+            "Masculin singulier"
+          ],
+          "bonneReponse": 0,
+          "explication": "Une indique ici un féminin singulier, même si souris se termine par s."
+        },
+        {
+          "id": "fa3",
+          "competence": "accord-adjectif",
+          "enonce": "Quel groupe est bien accordé ?",
+          "options": [
+            "des maisons blanc",
+            "des maisons blanches",
+            "des maisons blanche"
+          ],
+          "bonneReponse": 1,
+          "explication": "Maisons est féminin pluriel. L’adjectif prend la forme blanches."
+        },
+        {
+          "id": "fa4",
+          "competence": "accord-adjectif",
+          "enonce": "Quel est le pluriel de « un sac léger » ?",
+          "options": [
+            "des sac légers",
+            "des sacs léger",
+            "des sacs légers"
+          ],
+          "bonneReponse": 2,
+          "explication": "Au pluriel, le déterminant devient des et on écrit sacs légers."
+        }
+      ],
+      "video": null
+    },
+    {
+      "id": "sujet-verbe",
+      "titre": "Accorder le verbe avec le sujet",
+      "matiere": "Français",
+      "chapitre": "Grammaire",
+      "niveau": "Collège",
+      "objectif": "Identifier le sujet d’un verbe et trouver la bonne terminaison.",
+      "lecons": [
+        {
+          "titre": "Chercher le sujet",
+          "texte": "Dans Les voisins discutent, le verbe est discutent. Qui discute ? Les voisins. Tu peux remplacer ce groupe sujet par ils."
+        },
+        {
+          "titre": "Accorder au singulier ou au pluriel",
+          "texte": "On écrit La voisine discute et Les voisines discutent. Le verbe s’accorde avec le sujet, même si sa terminaison s’entend peu."
+        },
+        {
+          "titre": "Repérer le mot qui commande l’accord",
+          "texte": "Dans Le sac des élèves tombe, le sujet complet est Le sac des élèves. Le nom principal est sac, au singulier. On écrit donc tombe."
+        },
+        {
+          "titre": "Accorder malgré un groupe qui sépare le sujet et le verbe",
+          "texte": "Dans Les branches du grand arbre bougent, le sujet complet est Les branches du grand arbre. Le mot principal est branches, au pluriel. Le mot arbre est plus proche du verbe mais ne commande pas son accord."
+        },
+        {
+          "titre": "À toi de jouer : identifier le sujet",
+          "texte": "Choisis entre traverse et traversent : Le groupe de cyclistes ___ le village.\nCorrigé : Le groupe de cyclistes traverse le village. Le sujet a pour nom principal groupe, au singulier. Remplace le groupe sujet par il pour vérifier : il traverse."
+        }
+      ],
+      "questions": [
+        {
+          "id": "fs1",
+          "competence": "reperer-sujet",
+          "enonce": "Quel est le sujet de « Les oiseaux chantent » ?",
+          "options": [
+            "chantent",
+            "Les oiseaux",
+            "oiseaux chantent"
+          ],
+          "bonneReponse": 1,
+          "explication": "Les oiseaux fait l’action de chanter et peut être remplacé par ils."
+        },
+        {
+          "id": "fs2",
+          "competence": "reperer-sujet",
+          "enonce": "Quel groupe commande l’accord dans « La classe de sixième visite le musée » ?",
+          "options": [
+            "le musée",
+            "de sixième",
+            "La classe de sixième"
+          ],
+          "bonneReponse": 2,
+          "explication": "La classe de sixième est le sujet. Son nom principal classe est singulier."
+        },
+        {
+          "id": "fs3",
+          "competence": "accord-verbe",
+          "enonce": "Complète : Les enfants ___ dans la cour.",
+          "options": [
+            "jouent",
+            "joue",
+            "jouez"
+          ],
+          "bonneReponse": 0,
+          "explication": "Les enfants peut être remplacé par ils. Au présent, on écrit ils jouent."
+        },
+        {
+          "id": "fs4",
+          "competence": "accord-verbe",
+          "enonce": "Complète : Le chat des voisins ___ sur le canapé.",
+          "options": [
+            "dorment",
+            "dort",
+            "dormez"
+          ],
+          "bonneReponse": 1,
+          "explication": "Le chat est le nom principal du sujet. Le verbe est donc au singulier : dort."
+        }
+      ],
+      "video": null
+    }
+  ]
+}

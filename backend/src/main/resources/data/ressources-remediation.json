@@ -1,0 +1,263 @@
+[
+  {
+    "matiere": "Mathématiques",
+    "titre": "Multiplier des nombres entiers",
+    "description": "Reprends les premières multiplications à partir de groupes de même taille.",
+    "fournisseur": "Khan Academy",
+    "langue": "Anglais",
+    "lien": "https://www.khanacademy.org/math/arithmetic/division-intro",
+    "motsCles": "multiplication entiers multiplier produit paquets addition répétée tables"
+  },
+  {
+    "matiere": "Mathématiques",
+    "titre": "S’exercer sur les fractions équivalentes",
+    "description": "Compare des fractions à l’aide de figures qui représentent la même quantité.",
+    "fournisseur": "Khan Academy",
+    "langue": "Anglais",
+    "lien": "https://en.khanacademy.org/e/visualizing-equivalent-fractions",
+    "motsCles": "fraction équivalente fractions équivalentes numérateur dénominateur simplifier multiplier diviser"
+  },
+  {
+    "matiere": "Mathématiques",
+    "titre": "Calculer le pourcentage d’un nombre",
+    "description": "Suis un exemple de calcul de pourcentage à partir d’une fraction ou d’un nombre décimal.",
+    "fournisseur": "Khan Academy",
+    "langue": "Anglais",
+    "lien": "https://www.khanacademy.org/math/algebra-basics/core-algebra-foundations/algebra-foundations-decimal-operations/v/taking-a-percentage-example",
+    "motsCles": "pourcentage calculer taux pour cent quantité nombre"
+  },
+  {
+    "matiere": "Mathématiques",
+    "titre": "Les priorités opératoires",
+    "description": "Choisis dans quel ordre effectuer les opérations dans une expression.",
+    "fournisseur": "Khan Academy",
+    "langue": "Anglais",
+    "lien": "https://www.khanacademy.org/math/pre-algebra/pre-algebra-arith-review/pre-algebra-order-of-operations/a/order-of-operations-review",
+    "motsCles": "priorités opératoires parenthèses enchaînement expressions opérations produits quotients"
+  },
+  {
+    "matiere": "Mathématiques",
+    "titre": "Calculer l’aire d’un triangle",
+    "description": "Entraîne-toi à identifier la base et sa hauteur avant de calculer l’aire.",
+    "fournisseur": "Khan Academy",
+    "langue": "Anglais",
+    "lien": "https://www.khanacademy.org/e/area_of_triangles_1",
+    "motsCles": "aire triangle base hauteur perpendiculaire"
+  },
+  {
+    "matiere": "Mathématiques",
+    "titre": "Calculer l’aire d’un trapèze",
+    "description": "Applique la formule de l’aire à des trapèzes de tailles différentes.",
+    "fournisseur": "Khan Academy",
+    "langue": "Anglais",
+    "lien": "https://www.khanacademy.org/exercise/areas_of_trapezoids_rhombi_and_kites",
+    "motsCles": "aire trapèze bases parallèles moyenne hauteur"
+  },
+  {
+    "matiere": "Mathématiques",
+    "titre": "Moyenne et médiane",
+    "description": "Compare les méthodes de calcul de la moyenne et de la médiane sur une série.",
+    "fournisseur": "Khan Academy",
+    "langue": "Anglais",
+    "lien": "https://www.khanacademy.org/math/statistics-probability/summarizing-quantitative-data/mean-median-basics/a/mean-and-median",
+    "motsCles": "moyenne médiane série ordonner ranger valeurs effectif nombre centrale statistiques"
+  },
+  {
+    "matiere": "Mathématiques",
+    "titre": "Repérer l’hypoténuse",
+    "description": "Identifie le côté opposé à l’angle droit avant d’appliquer la relation de Pythagore.",
+    "fournisseur": "Khan Academy",
+    "langue": "Anglais",
+    "lien": "https://www.khanacademy.org/math/basic-geo/basic-geo-pythagorean-topic/basic-geo-pythagorean-theorem/v/the-pythagorean-theorem",
+    "motsCles": "identifier reconnaître hypoténuse côté opposé angle droit triangle rectangle repérer"
+  },
+  {
+    "matiere": "Mathématiques",
+    "titre": "Exercices guidés sur Pythagore",
+    "description": "Entraîne-toi à calculer la longueur d’un côté d’un triangle rectangle.",
+    "fournisseur": "Khan Academy",
+    "langue": "Anglais",
+    "lien": "https://www.khanacademy.org/math/geometry-home/geometry-pythagorean-theorem/modal/a/pythagorean-theorem-intro",
+    "motsCles": "théorème appliquer pythagore calculer longueur côté triangle rectangle carré"
+  },
+  {
+    "matiere": "Mathématiques",
+    "titre": "Réviser les carrés et les racines carrées",
+    "description": "Relie le carré d’un nombre à sa racine et teste-toi.",
+    "fournisseur": "Khan Academy",
+    "langue": "Anglais",
+    "lien": "https://www.khanacademy.org/math/fl-8th-math/cc-8th-numbers-operations/a/square-roots-review",
+    "motsCles": "carrés racines carrée racine carré parfait utiliser"
+  },
+  {
+    "matiere": "Informatique",
+    "titre": "Premiers pas en Python",
+    "description": "Commence par le chapitre sur les variables et les expressions en Python.",
+    "fournisseur": "Khan Academy",
+    "langue": "Anglais",
+    "lien": "https://www.khanacademy.org/computing/intro-to-python-fundamentals/x5279a44ae0ab15d6%3Acomputational-thinking-with-variables/x5279a44ae0ab15d6%3Athe-programming-platform/a/course-intro",
+    "motsCles": "variables variable python stocker affectations affectation valeur expression données"
+  },
+  {
+    "matiere": "Informatique",
+    "titre": "Conditions et algorithmes en Python",
+    "description": "Dans le cours Python, ouvre le chapitre sur les algorithmes et les conditions.",
+    "fournisseur": "Khan Academy",
+    "langue": "Anglais",
+    "lien": "https://www.khanacademy.org/computing",
+    "motsCles": "conditions condition comparaison branche algorithme if else vrai faux python"
+  },
+  {
+    "matiere": "Informatique",
+    "titre": "Comprendre les bits et le système binaire",
+    "description": "Lis la valeur de chaque position et additionne les poids des bits actifs.",
+    "fournisseur": "Khan Academy",
+    "langue": "Anglais",
+    "lien": "https://www.khanacademy.org/a/bits-and-binary",
+    "motsCles": "poids bits position positions binaire puissance deux systèmes base dix"
+  },
+  {
+    "matiere": "Informatique",
+    "titre": "Convertir un nombre décimal en binaire",
+    "description": "Décompose de petits nombres en utilisant les poids des positions binaires.",
+    "fournisseur": "Khan Academy",
+    "langue": "Anglais",
+    "lien": "https://www.khanacademy.org/computing/computers-and-internet/xcae6f4a7ff015e7d%3Adigital-information/xcae6f4a7ff015e7d%3Abinary-numbers/v/converting-decimal-numbers-to-binary",
+    "motsCles": "conversion convertir binaire base dix décimal additionne poids"
+  },
+  {
+    "matiere": "Physique",
+    "titre": "Convertir heures, minutes et secondes",
+    "description": "Vérifie les conversions de durée avant de calculer une vitesse.",
+    "fournisseur": "Khan Academy",
+    "langue": "Anglais",
+    "lien": "https://www.khanacademy.org/v/time-unit-conversion",
+    "motsCles": "unités distance durée temps minutes heures seconde transformer convertir"
+  },
+  {
+    "matiere": "Physique",
+    "titre": "Calculer la vitesse moyenne",
+    "description": "Suis un exemple qui relie la distance parcourue au temps du trajet.",
+    "fournisseur": "Khan Academy",
+    "langue": "Anglais",
+    "lien": "https://www.khanacademy.org/science/physics/one-dimensional-motion/v/calculating-average-velocity-or-speed",
+    "motsCles": "vitesse moyenne divise distance totale durée totale trajet km/h"
+  },
+  {
+    "matiere": "Physique",
+    "titre": "Introduction aux circuits électriques",
+    "description": "Dans l’unité d’électricité, ouvre la leçon sur le courant et les circuits.",
+    "fournisseur": "Khan Academy",
+    "langue": "Anglais",
+    "lien": "https://www.khanacademy.org/science/kn-class-10-science",
+    "motsCles": "circuit ouvert fermé interrupteur boucle courant lampe branche chemin"
+  },
+  {
+    "matiere": "Physique",
+    "titre": "Reconnaître les montages en série et en dérivation",
+    "description": "Observe comment les composants sont reliés dans chacun des deux montages.",
+    "fournisseur": "Khan Academy",
+    "langue": "Anglais",
+    "lien": "https://www.khanacademy.org/science/physics/circuits-topic/circuits-resistance/a/series-and-parallel-circuits",
+    "motsCles": "série dérivation parallèle branches circuits branchement"
+  },
+  {
+    "matiere": "Anglais",
+    "titre": "Accorder le sujet et le verbe en anglais",
+    "description": "Revois les formes de to be puis la terminaison du verbe à la troisième personne.",
+    "fournisseur": "Khan Academy",
+    "langue": "Anglais",
+    "lien": "https://www.khanacademy.org/grammar-topic/subject-verb-agreement",
+    "motsCles": "formes to be am are is accord accorder présent simple verbe he she sujet third plays"
+  },
+  {
+    "matiere": "Anglais",
+    "titre": "Former une négation au présent simple",
+    "description": "Fais les exercices de la section sur do not et does not.",
+    "fournisseur": "British Council",
+    "langue": "Anglais",
+    "lien": "https://learnenglish.britishcouncil.org/free-resources/grammar/english-grammar-reference/present-simple",
+    "motsCles": "négation former négative présent simple do does not don't doesn't verbe base"
+  },
+  {
+    "matiere": "Anglais",
+    "titre": "Questions et réponses avec le verbe « to be »",
+    "description": "Repère les formes du verbe être dans des questions et des réponses courtes.",
+    "fournisseur": "British Council",
+    "langue": "Anglais",
+    "lien": "https://learnenglish.britishcouncil.org/free-resources/grammar/english-grammar-reference/questions-negatives",
+    "motsCles": "phrases présentation origine âge questions réponses forms am are name from years old"
+  },
+  {
+    "matiere": "Français",
+    "titre": "Les accords dans le groupe nominal",
+    "description": "Repère le nom puis vérifie le genre et le nombre des mots qui l’accompagnent.",
+    "fournisseur": "Lumni",
+    "langue": "Français",
+    "lien": "https://www.lumni.fr/video/les-accords-dans-le-groupe-nominal",
+    "motsCles": "genre nombre nom groupe nominal déterminant repérer féminin singulier pluriel"
+  },
+  {
+    "matiere": "Français",
+    "titre": "L’adjectif et ses accords",
+    "description": "Observe les changements de l’adjectif au féminin et au pluriel.",
+    "fournisseur": "Lumni",
+    "langue": "Français",
+    "lien": "https://www.lumni.fr/video/l-adjectif-et-ses-accords",
+    "motsCles": "accord adjectif adjectifs féminin pluriel nom couleur"
+  },
+  {
+    "matiere": "Français",
+    "titre": "Reconnaître le groupe nominal sujet",
+    "description": "Identifie de qui ou de quoi parle le verbe.",
+    "fournisseur": "Lumni",
+    "langue": "Français",
+    "lien": "https://www.lumni.fr/video/reconnaitre-le-groupe-nominal-sujet",
+    "motsCles": "repérer sujet groupe nominal sujet verbe identifier"
+  },
+  {
+    "matiere": "Français",
+    "titre": "Accorder le sujet et le verbe",
+    "description": "Vérifie le nombre du sujet et applique l’accord au verbe.",
+    "fournisseur": "Lumni",
+    "langue": "Français",
+    "lien": "https://www.lumni.fr/video/accord-groupe-nominal-sujet-et-verbe",
+    "motsCles": "accord accorder sujet verbe singulier pluriel terminaisons"
+  },
+  {
+    "matiere": "Mathématiques",
+    "titre": "Conserver l’égalité dans une équation",
+    "description": "Retire la même quantité des deux membres, avec l’exemple d’une balance.",
+    "fournisseur": "Khan Academy",
+    "langue": "Anglais",
+    "lien": "https://www.khanacademy.org/math/engageny-alg-1/alg1-1/alg1-1c-solving-equations/v/why-we-do-the-same-thing-to-both-sides-simple-equations",
+    "motsCles": "égalité conserver équilibre opération deux membres côtés addition soustrais"
+  },
+  {
+    "matiere": "Mathématiques",
+    "titre": "Isoler l’inconnue en deux étapes",
+    "description": "Suis une résolution guidée, puis retrouve le coefficient de l’inconnue.",
+    "fournisseur": "Khan Academy",
+    "langue": "Anglais",
+    "lien": "https://www.khanacademy.org/math/cc-seventh-grade-math/cc-7th-variables-expressions/cc-7th-2-step-equations/v/solving-equations-1",
+    "motsCles": "isoler inconnue coefficient annule divise équation résoudre"
+  },
+  {
+    "matiere": "Mathématiques",
+    "titre": "Traduire un énoncé en équation",
+    "description": "Écris l’équation qui correspond à un problème, puis trouve la valeur cherchée.",
+    "fournisseur": "Khan Academy",
+    "langue": "Anglais",
+    "lien": "https://en.khanacademy.org/e/linear-equation-world-problems-2",
+    "motsCles": "mettre équation modéliser traduire phrase énoncé problèmes nom inconnue vérifier réponse situation"
+  },
+  {
+    "matiere": "Mathématiques",
+    "titre": "Ordonner une série de valeurs",
+    "description": "Fais l’exercice de classement en bas de page avant de déterminer la médiane.",
+    "fournisseur": "Khan Academy",
+    "langue": "Anglais",
+    "lien": "https://www.khanacademy.org/math/statistics-probability/describing-relationships-quantitative-data/quantitative-data/mean-median-and-mode/a/mean-median-and-mode-review",
+    "motsCles": "ordonner série trie ranger recopier répétitions garder valeurs croissant"
+  }
+]
