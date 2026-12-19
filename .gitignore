@@ -5,3 +5,9 @@ donnees-locales/
 backend/donnees-locales/
 .idea/
 *.iml
+__pycache__/
+.venv/
+.env
+*.sqlite
+*.sqlite-shm
+*.sqlite-wal

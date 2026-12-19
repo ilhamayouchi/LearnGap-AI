@@ -1,7 +1,7 @@
 import React, { useState, useEffect, useRef } from 'react';
 import './Chatbot.css';
 
-const API = (import.meta.env.VITE_API_URL || 'http://localhost:8010') + '/api/chat';
+const API = '/api/chat';
 const SUGGESTIONS = ['Mes lacunes', 'Recommande-moi des cours', 'Génère un quiz', 'Explique-moi une notion'];
 const WELCOME = {
   role: 'assistant',
@@ -70,7 +70,6 @@ export default function Chatbot() {
   async function send(q, base = messages) {
     q = q.trim();
     if (!q || busy) return;
-    const history = base.filter(m => m !== WELCOME && !m.error).slice(-10).map(({ role, content }) => ({ role, content }));
     setMessages([...base, { role: 'user', content: q }]);
     setText('');
     setBusy(true);
@@ -78,13 +77,13 @@ export default function Chatbot() {
       const r = await fetch(API, {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({ message: q, history })
+        body: JSON.stringify({ message: q })
       });
       if (!r.ok) throw new Error();
       const d = await r.json();
       setMessages(p => [...p, { role: 'assistant', content: d.reply, sources: d.sources }]);
     } catch {
-      setMessages(p => [...p, { role: 'assistant', error: true, retry: q, content: 'Je n’arrive pas à répondre pour le moment. Vérifie que le service du chatbot et Ollama sont lancés.' }]);
+      setMessages(p => [...p, { role: 'assistant', error: true, retry: q, content: 'Je n’arrive pas à répondre pour le moment. Réessaie dans un instant.' }]);
     } finally {
       setBusy(false);
     }

@@ -2,6 +2,7 @@ import argparse
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 import json
 from pathlib import Path
+from assistant_chat import repondre as repondre_chat
 
 
 CHAMPS_LIEN = ("titre", "description", "fournisseur", "langue", "lien")
@@ -45,6 +46,9 @@ class Api(BaseHTTPRequestHandler):
             self.repondre(404, {"erreur": "Adresse inconnue"})
 
     def do_POST(self):
+        if self.path == "/chat":
+            self.chat()
+            return
         if self.path != "/recommandations":
             self.repondre(404, {"erreur": "Adresse inconnue"})
             return
@@ -64,6 +68,26 @@ class Api(BaseHTTPRequestHandler):
             self.repondre(400, {"erreur": "Indique une matière et une liste de compétences."})
             return
         self.repondre(200, recommander(self.server.index, matiere, competences))
+
+    def chat(self):
+        try:
+            taille = int(self.headers.get("Content-Length", "0"))
+            if not 0 < taille <= 65536:
+                raise ValueError
+            donnees = json.loads(self.rfile.read(taille))
+            message = donnees["message"].strip()
+            historique = donnees.get("history") or []
+            if not 0 < len(message) <= 2000 or not isinstance(historique, list) or len(historique) > 4:
+                raise ValueError
+            for entree in historique:
+                if entree["role"] not in ("user", "assistant") or not isinstance(entree["content"], str):
+                    raise ValueError
+                if len(entree["content"]) > 1500:
+                    raise ValueError
+        except (ValueError, AttributeError, KeyError, TypeError):
+            self.repondre(400, {"message": "Question ou historique invalide."})
+            return
+        self.repondre(200, repondre_chat(message, historique))
 
 
 if __name__ == "__main__":

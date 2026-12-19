@@ -1,0 +1,9 @@
+services:
+  - type: web
+    name: learngap-ai
+    runtime: docker
+    plan: free
+    healthCheckPath: /api/cours
+    envVars:
+      - key: SERVER_SERVLET_SESSION_COOKIE_SECURE
+        value: "true"

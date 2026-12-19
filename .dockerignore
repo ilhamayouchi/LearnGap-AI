@@ -1,0 +1,11 @@
+.git
+**/node_modules
+**/dist
+**/target
+**/__pycache__
+**/donnees-locales
+**/.env
+**/.venv
+**/*.sqlite*
+**/vector_db
+*.jar
