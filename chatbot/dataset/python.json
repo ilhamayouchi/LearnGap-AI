@@ -1,0 +1,30 @@
+[
+  {
+    "matiere": "python",
+    "competence": "Listes",
+    "niveau": "debutant",
+    "type": "cours",
+    "contenu": "Une liste est une collection ordonnee et modifiable."
+  },
+  {
+    "matiere": "python",
+    "competence": "Fonctions",
+    "niveau": "debutant",
+    "type": "cours",
+    "contenu": "def declare une fonction; return renvoie une valeur."
+  },
+  {
+    "matiere": "python",
+    "competence": "Exceptions",
+    "niveau": "debutant",
+    "type": "cours",
+    "contenu": "try et except permettent de traiter des exceptions."
+  },
+  {
+    "matiere": "python",
+    "competence": "Dictionnaires",
+    "niveau": "debutant",
+    "type": "cours",
+    "contenu": "Un dictionnaire associe des cles a des valeurs."
+  }
+]

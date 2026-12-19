@@ -1,0 +1,30 @@
+[
+  {
+    "matiere": "sql",
+    "competence": "SELECT",
+    "niveau": "debutant",
+    "type": "cours",
+    "contenu": "SELECT lit des donnees; WHERE filtre les lignes."
+  },
+  {
+    "matiere": "sql",
+    "competence": "JOIN",
+    "niveau": "debutant",
+    "type": "cours",
+    "contenu": "JOIN combine des lignes selon une condition."
+  },
+  {
+    "matiere": "sql",
+    "competence": "GROUP BY",
+    "niveau": "debutant",
+    "type": "cours",
+    "contenu": "GROUP BY regroupe les lignes pour les fonctions agregat."
+  },
+  {
+    "matiere": "sql",
+    "competence": "Transactions",
+    "niveau": "debutant",
+    "type": "cours",
+    "contenu": "COMMIT valide une transaction et ROLLBACK annule ses changements."
+  }
+]
