@@ -1,0 +1,30 @@
+[
+  {
+    "matiere": "javascript",
+    "competence": "Variables",
+    "niveau": "debutant",
+    "type": "cours",
+    "contenu": "let permet la reassignment, const interdit la reassignment."
+  },
+  {
+    "matiere": "javascript",
+    "competence": "Boucles",
+    "niveau": "debutant",
+    "type": "cours",
+    "contenu": "for repete des instructions; while continue tant que la condition est vraie. Exemple: for(let i=0;i<5;i++) console.log(i);"
+  },
+  {
+    "matiere": "javascript",
+    "competence": "Fonctions",
+    "niveau": "debutant",
+    "type": "cours",
+    "contenu": "Une fonction accepte des parametres et peut retourner une valeur."
+  },
+  {
+    "matiere": "javascript",
+    "competence": "Promesses",
+    "niveau": "debutant",
+    "type": "cours",
+    "contenu": "Une Promise represente un resultat asynchrone; await attend sa resolution dans une fonction async."
+  }
+]

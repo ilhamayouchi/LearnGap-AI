@@ -1,0 +1,8 @@
+fastapi
+uvicorn
+chromadb
+sentence-transformers
+ollama
+pypdf
+mysql-connector-python
+python-dotenv

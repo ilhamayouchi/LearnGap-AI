@@ -1,0 +1,30 @@
+[
+  {
+    "matiere": "react",
+    "competence": "State",
+    "niveau": "debutant",
+    "type": "cours",
+    "contenu": "useState retourne une valeur et une fonction de mise a jour qui declenche un nouveau rendu."
+  },
+  {
+    "matiere": "react",
+    "competence": "Props",
+    "niveau": "debutant",
+    "type": "cours",
+    "contenu": "Les props transmettent des donnees du parent a enfant."
+  },
+  {
+    "matiere": "react",
+    "competence": "Effets",
+    "niveau": "debutant",
+    "type": "cours",
+    "contenu": "useEffect synchronise un composant avec un systeme externe."
+  },
+  {
+    "matiere": "react",
+    "competence": "Listes",
+    "niveau": "debutant",
+    "type": "cours",
+    "contenu": "map permet de rendre une liste avec une key stable."
+  }
+]
